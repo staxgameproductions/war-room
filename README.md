@@ -2,6 +2,8 @@
 
 An unofficial, fan-made browser version of the World War II strategy board game War Room: seven nations on one map, played against friends or the computer.
 
+Based on War Room, a board game designed by Larry Harris and published by Nightingale Games: [https://nightingale-games.com/war-room](https://nightingale-games.com/war-room). Not affiliated with Nightingale Games.
+
 Play: https://staxgameproductions.github.io/war-room/
 
 ## License
